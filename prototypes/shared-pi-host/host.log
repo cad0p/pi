@@ -1,0 +1,10 @@
+2026-12-03T21:55:49.059Z host up rss=137 anon=85 heapUsed=45
+2026-12-03T21:55:49.060Z listening /data/tmp/pidaemon/sock
+host pid=1784602
+2026-12-03T21:55:56.710Z probe windows=0 rss=141 anon=89 heapUsed=32
+2026-12-03T21:56:00.290Z window 1 cwd=/home/pier/.pi ready in 1575ms rss=233 anon=177 heapUsed=98
+2026-12-03T21:56:40.813Z probe windows=1 rss=167 anon=111 heapUsed=71
+2026-12-03T21:56:43.422Z window 2 cwd=/home/pier/open-source/github/pi-subagents-tintinweb ready in 686ms rss=212 anon=156 heapUsed=90
+2026-12-03T21:57:24.812Z probe windows=2 rss=167 anon=111 heapUsed=71
+2026-12-03T21:57:27.417Z window 3 cwd=/home/pier/personal/github/Goldmine ready in 665ms rss=208 anon=152 heapUsed=91
+2026-12-03T21:58:08.800Z probe windows=3 rss=169 anon=113 heapUsed=75
